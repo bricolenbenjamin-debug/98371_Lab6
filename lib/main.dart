@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import 'booking_form_page.dart';
 
 void main() => runApp(const HotelApp());

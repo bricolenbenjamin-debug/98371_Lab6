@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Animation: fades a widget in while it slides up a few pixels.
 class FadeSlideIn extends StatelessWidget {
   const FadeSlideIn({
     super.key,
